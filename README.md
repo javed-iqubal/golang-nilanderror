@@ -1,1 +1,1 @@
-# golang-nilanderror
+# Golang <nil> and error
